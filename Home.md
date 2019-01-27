@@ -1,5 +1,3 @@
-# EligoCore Enterprise ASP.NET Core Architecture
-
 EligoCore is an Enterprise ASP.NET Core framework which is designed for microservice web applications using: 
 
 * [Eureka - https://github.com/Netflix/eureka](https://github.com/Netflix/eureka)
